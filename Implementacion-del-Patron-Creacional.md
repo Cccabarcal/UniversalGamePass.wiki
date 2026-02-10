@@ -44,6 +44,9 @@ def crear_suscripcion(self, user, plan_id):
     return suscripcion
 
 
+
+
+
 ## Configuracion de entorno
 
 En `settings.py`:
