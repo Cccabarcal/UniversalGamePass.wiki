@@ -1,16 +1,5 @@
 # Justificación de la estructura de carpetas elegida
-
-## core/
-├── domain/          # Lógica de negocio pura (sin dependencias externas)
-│   ├── builders.py  # Patrón Builder - construcción segura de entidades
-├── infra/           # Implementaciones concretas de puertos
-│   ├── factories.py  # Patrón Factory - inyección de dependencias
-├── models.py        # Entidades de datos (ORM)
-├── serializers.py   # Validación y transformación de datos (DRF)
-├── services.py      # Capa de servicios - orquestación de lógica
-├── views.py         # Controladores HTTP (web + API REST)
-├── urls.py          # Enrutamiento
-└── admin.py         # Administración
+<img width="581" height="237" alt="image" src="https://github.com/user-attachments/assets/5cb258ae-1a4f-4cde-a237-9753dea69a3c" />
 
 1. **Separación de Responsabilidades (SRP)**
 - **domain/**: Contiene la lógica de negocio pura sin dependencias de frameworks
@@ -41,4 +30,6 @@ class NotificadorFactory:
 - Services desacoplados de ORM
 
 
-#Diagrama de Secuencia de la funcionalidad mas compleja implementada
+
+# Diagrama de Secuencia de la funcionalidad mas compleja implementada
+
