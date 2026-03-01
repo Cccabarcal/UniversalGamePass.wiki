@@ -19,6 +19,10 @@ class NotificadorFactory:
     def crear():
         return EmailNotificador() if settings.ENV_TYPE == "PROD" else ConsolaNotificador()
 
+
+
+
+
 3. **Escalabilidad Horizontal**
 - **API REST con /api/** prefix**: Preparado para API Gateway
 - **Serializers con validaciones**: Desacoplados de modelos
