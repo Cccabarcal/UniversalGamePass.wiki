@@ -37,8 +37,7 @@ class NotificadorFactory:
 
 
 
-# Explicación de como el sistema esta preparado para un API Gateway (Vision
-de escalabilidad)
+# Explicación de como el sistema esta preparado para un API Gateway (Vision de escalabilidad)
 
 UniversalGamePass está diseñado para ser un ejemplo educativo de cómo una aplicación moderna puede escalarse detrás de un API Gateway. La idea es que el API Gateway (Kong, AWS API Gateway, Traefik) sea la puerta de entrada que gestione múltiples instancias de la aplicación Django en paralelo, sin que cada instancia necesite conocer o coordinar con las otras.
 
