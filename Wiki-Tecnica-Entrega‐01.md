@@ -19,7 +19,7 @@ class NotificadorFactory:
     def crear():
         return EmailNotificador() if settings.ENV_TYPE == "PROD" else ConsolaNotificador()
 
-
+end
 
 
 
