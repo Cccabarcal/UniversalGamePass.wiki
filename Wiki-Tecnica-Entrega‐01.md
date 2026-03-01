@@ -1,5 +1,6 @@
 # Justificación de la estructura de carpetas elegida
-core/
+
+## core/
 ├── domain/          # Lógica de negocio pura (sin dependencias externas)
 │   ├── builders.py  # Patrón Builder - construcción segura de entidades
 ├── infra/           # Implementaciones concretas de puertos
