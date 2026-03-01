@@ -1,4 +1,4 @@
-#Justificación de la estructura de carpetas elegida
+# Justificación de la estructura de carpetas elegida
 core/
 ├── domain/          # Lógica de negocio pura (sin dependencias externas)
 │   ├── builders.py  # Patrón Builder - construcción segura de entidades
