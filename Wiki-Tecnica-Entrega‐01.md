@@ -12,7 +12,7 @@ En services.py - el servicio NO depende de EmailNotificador
 def __init__(self, notificador):  # Inyectamos la abstracción
     self.notificador = notificador
 
-# En infra/factories.py - la fábrica decide qué implementación crear
+En infra/factories.py - la fábrica decide qué implementación crear
 class NotificadorFactory:
     @staticmethod
     def crear():
