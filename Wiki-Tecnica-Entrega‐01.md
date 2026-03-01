@@ -8,8 +8,7 @@
 - **views.py**: Solo despacho HTTP, no lógica de negocio
 
 2. **Inversión de Dependencias (DIP)**
-```python
-# En services.py - el servicio NO depende de EmailNotificador
+En services.py - el servicio NO depende de EmailNotificador
 def __init__(self, notificador):  # Inyectamos la abstracción
     self.notificador = notificador
 
@@ -18,9 +17,6 @@ class NotificadorFactory:
     @staticmethod
     def crear():
         return EmailNotificador() if settings.ENV_TYPE == "PROD" else ConsolaNotificador()
-
-end
-
 
 
 3. **Escalabilidad Horizontal**
