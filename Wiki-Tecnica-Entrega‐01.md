@@ -41,7 +41,7 @@ class NotificadorFactory:
 
 UniversalGamePass está diseñado para ser un ejemplo educativo de cómo una aplicación moderna puede escalarse detrás de un API Gateway. La idea es que el API Gateway (Kong, AWS API Gateway, Traefik) sea la puerta de entrada que gestione múltiples instancias de la aplicación Django en paralelo, sin que cada instancia necesite conocer o coordinar con las otras.
 
-## 5 Características Clave para API Gateway
+## Características Clave para API Gateway
 
 **1. Endpoints API claramente separados** - Las rutas comienzan con /api/, permitiendo que el API Gateway las identifique fácilmente y las enrute hacia un cluster de servidores Django. Las rutas internas (como /accounts/) permanecen privadas.
 
