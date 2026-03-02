@@ -33,6 +33,7 @@ class NotificadorFactory:
 
 # Diagrama de Secuencia de la funcionalidad mas compleja implementada
 
+<img width="7718" height="8192" alt="Diagrama de secuenvia" src="https://github.com/user-attachments/assets/40291a5b-a4bb-46d2-9082-435e84744e15" />
 
 
 
