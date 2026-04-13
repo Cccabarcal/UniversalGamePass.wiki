@@ -362,17 +362,7 @@ docker-compose up
 # 4. Managed databases para BD
 ```
 
----
 
-## 📚 Referencias
-
-- [Martin Fowler - Strangler Fig Pattern](https://martinfowler.com/bliki/StranglerFigApplication.html)
-- [Django REST Framework](https://www.django-rest-framework.org/)
-- [Flask](https://flask.palletsprojects.com/)
-- [Nginx Reverse Proxy](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
-- [Docker Compose](https://docs.docker.com/compose/)
-
----
 
 ## 👥 Contribuyentes
 
